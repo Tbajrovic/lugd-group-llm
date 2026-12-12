@@ -1,0 +1,11 @@
+{
+  "factors": 64,
+  "lambda": 0.1,
+  "iterations": 12,
+  "test_rmse": 0.8584942491357362,
+  "test_mae": 0.6795746749549637,
+  "baselines_test_rmse": {
+    "global_mean": 1.1168309450149536,
+    "item_mean": 0.9796187713267703
+  }
+}

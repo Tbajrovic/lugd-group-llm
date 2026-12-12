@@ -1,0 +1,17 @@
+{
+  "2": {
+    "anon": 264,
+    "titles": 642,
+    "ratings_in_prompt": 60
+  },
+  "4": {
+    "anon": 343,
+    "titles": 727,
+    "ratings_in_prompt": 120
+  },
+  "8": {
+    "anon": 501,
+    "titles": 875,
+    "ratings_in_prompt": 240
+  }
+}

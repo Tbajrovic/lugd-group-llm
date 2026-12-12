@@ -1,0 +1,27 @@
+{
+  "train": {
+    "ratings": 698989,
+    "share": 0.7000895407580717,
+    "mean_rating": 3.582338205608386,
+    "share_4_5": 0.5754668528403165,
+    "users": 6034,
+    "movies": 3260
+  },
+  "validation": {
+    "ratings": 99790,
+    "share": 0.09994711686771605,
+    "mean_rating": 3.586070748572001,
+    "share_4_5": 0.5762300831746668,
+    "users": 6034,
+    "movies": 3185
+  },
+  "test": {
+    "ratings": 199649,
+    "share": 0.19996334237421226,
+    "mean_rating": 3.581560638921307,
+    "share_4_5": 0.5751393695936369,
+    "users": 6034,
+    "movies": 3248
+  },
+  "test_movies_unseen_in_train": 0
+}

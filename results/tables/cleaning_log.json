@@ -1,0 +1,16 @@
+{
+  "raw_users": 6040,
+  "raw_movies": 3883,
+  "raw_ratings": 1000209,
+  "dropped_missing": 0,
+  "dropped_invalid_rating": 0,
+  "dropped_duplicates": 0,
+  "dropped_unknown_ids": 0,
+  "movies_with_ratings": 3706,
+  "movies_removed_sparse": 446,
+  "ratings_removed_sparse_movies": 1670,
+  "users_removed": 6,
+  "final_ratings": 998428,
+  "final_users": 6034,
+  "final_movies": 3260
+}
