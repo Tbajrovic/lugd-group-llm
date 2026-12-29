@@ -1,0 +1,8 @@
+strategy,nDCG_mean,nDCG_min,nDCG_minmax
+AVG,0.922,0.85,0.882
+EP-FuzzDA,0.918,0.858,0.895
+FirstK,0.841,0.773,0.861
+LLM-anon_rows,0.834,0.74,0.822
+LLM-titles_rows,0.849,0.756,0.828
+LMS,0.907,0.854,0.9
+Random,0.697,0.6,0.77

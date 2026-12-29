@@ -1,0 +1,9 @@
+condition,size,answers,valid_share,json_error,wrong_length,out_of_pool_ids,duplicate_ids,mean_list_length,sec_per_answer
+anon_rows,2,150,1.0,0.0,0.0,0,0,10.0,2.965
+anon_rows,4,150,1.0,0.0,0.0,0,0,10.0,4.578
+anon_rows,8,150,1.0,0.0,0.0,0,0,10.0,10.049
+titles_rows,2,150,1.0,0.0,0.0,0,0,10.0,3.357
+titles_rows,4,150,1.0,0.0,0.0,0,0,10.0,5.826
+titles_rows,8,150,1.0,0.0,0.0,0,0,10.0,12.642
+anon_rows,all,450,1.0,0.0,0.0,0,0,10.0,5.864
+titles_rows,all,450,1.0,0.0,0.0,0,0,10.0,7.275

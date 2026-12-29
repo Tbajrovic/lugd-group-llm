@@ -1,0 +1,4 @@
+strategy,nDCG_mean,nDCG_min,nDCG_minmax
+AVG,0.921,0.847,0.878
+EP-FuzzDA,0.917,0.857,0.895
+LMS,0.91,0.855,0.898

@@ -1,0 +1,7 @@
+condition,size,jaccard_Random,jaccard_AVG,jaccard_LMS,jaccard_EP-FuzzDA,jaccard_FirstK,closest_AVG,closest_EP-FuzzDA,closest_LMS,closest_tie
+anon_rows,2,0.212,0.423,0.408,0.407,0.327,0.2,0.1,0.22,0.48
+anon_rows,4,0.216,0.411,0.405,0.394,0.229,0.167,0.047,0.227,0.56
+anon_rows,8,0.209,0.411,0.397,0.39,0.212,0.193,0.047,0.193,0.567
+titles_rows,2,0.213,0.423,0.404,0.412,0.347,0.16,0.08,0.127,0.633
+titles_rows,4,0.213,0.435,0.418,0.421,0.272,0.147,0.073,0.14,0.64
+titles_rows,8,0.223,0.447,0.417,0.43,0.287,0.18,0.053,0.173,0.593

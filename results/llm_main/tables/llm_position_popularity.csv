@@ -1,0 +1,8 @@
+strategy,mean_position,share_in_first_k_ids,neighbour_steps,mean_rating_rank,pop_ratio
+AVG,9.358,0.637,0.162,0.839,1.252
+EP-FuzzDA,9.587,0.628,0.168,0.821,1.225
+FirstK,5.5,1.0,1.0,0.688,1.09
+LLM-anon_rows,14.826,0.381,0.241,0.672,1.124
+LLM-titles_rows,13.484,0.451,0.193,0.693,1.188
+LMS,11.33,0.533,0.115,0.798,1.226
+Random,15.521,0.335,0.069,0.505,1.013
