@@ -22,7 +22,7 @@ scripts/
   pilot_core.py     prompts (one movie per line), batched generation, scoring, tests
   score_llm_answers.py  re-scores the saved LLM answers, no GPU needed
 notebooks/
-  step2_data_and_baselines.ipynb   step 2 in Colab with outputs
+  step2_data_and_baselines.ipynb   runs step 2 in Colab
   lugd_llm_pilot_qwen.ipynb        LLM pilot and prompt layout test, 45 groups
   lugd_llm_main_run.ipynb          LLM main run, 450 groups, 900 answers
 results/          tables, figures, groups and LLM inputs from step 2
