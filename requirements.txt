@@ -2,3 +2,10 @@ numpy
 pandas
 scipy
 matplotlib
+requests
+
+# only for running the LLM (GPU, see notebooks/lugd_llm_main_run.ipynb):
+# torch
+# transformers
+# accelerate
+# bitsandbytes
